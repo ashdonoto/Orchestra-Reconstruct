@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-Hant" data-type="software" data-radius="soft" data-motion data-buttons="solid">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="site-kind" content="software"><meta name="page-type" content="software">
+<title>Orchestra Reconstruct｜AI 輔助管弦樂聲部重建</title>
+<meta name="description" content="用同一段 39 音的法國號旋律，親手比較 Greedy 和 Graph 分組，再替其中一個聲部換上大提琴。">
+<meta property="og:title" content="Orchestra Reconstruct｜替 AI 生成的音樂找回圖層">
+<meta property="og:description" content="找出旋律、比較聲部分組，並在瀏覽器裡試聽自己的管弦樂編排。">
+<meta property="og:type" content="website"><meta name="theme-color" content="#07111b">
+<link rel="icon" href="./mark.svg" type="image/svg+xml">
+<link rel="preload" href="./instrument.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="./style.css">
+<script type="module" src="./app.js"></script>
+</head>
+<body>
+<!-- Software, collage. Deep navy and teal from the project's Logic demo. -->
+<a class="skip" href="#main">跳到主要內容</a>
+<header><nav class="wrap" aria-label="網站導覽">
+<a class="brand" href="#home"><img src="./mark.svg" width="34" height="34" alt="">Orchestra Reconstruct</a>
+<div id="navlinks"><a href="#layers">聲部概念</a><a href="#challenge">找旋律</a><a href="#compare">比較方法</a><a href="#studio">編曲工作站</a><a href="#research">研究結果</a></div>
+<a class="nav-action" href="#studio">開啟工作站 <i data-i="arrow"></i></a>
+<button id="menu" aria-expanded="false" aria-controls="navlinks" aria-label="開關選單"><i data-i="menu"></i></button>
+</nav></header>
+<main id="main">
+<section id="home" class="hero" data-enter><div class="wrap intro">
+<div class="hero-text">
+<p class="eyebrow">AI 輔助管弦樂聲部重建</p>
+<h1 data-enter-whole>Orchestra<br><span>Reconstruct</span></h1>
+<p class="slogan">替 AI 生成的音樂找回圖層。</p>
+<p class="lead">AI 可以生成音樂，但如果你只想修改其中一條旋律呢？</p>
+<div class="actions"><a class="btn primary" href="#layers">開始互動體驗 <i data-i="arrow"></i></a>
+<a class="btn" href="https://www.youtube.com/watch?v=Zw6nSqgre-4" target="_blank" rel="noopener noreferrer"><i data-i="video"></i>觀看完整 Demo</a></div>
+</div>
+<div class="hero-art" data-enter-media>
+<div class="deck" id="showcase">
+<div class="decktitle"><strong><i data-i="wave"></i> 練習曲 · Horn</strong><div class="group" id="heroModes"><button data-m="Original">原始</button><button data-m="Graph" aria-pressed="true">分聲部</button></div></div>
+<div id="heroRoll" class="roll"></div>
+<div id="heroBar" class="transport"></div>
+<div class="legends" id="heroLegend"></div>
+</div></div>
+<a class="next" href="#layers"><i data-i="down"></i>往下探索</a>
+</div></section>
+<section id="layers"><div class="wrap">
+<div class="section-title"><p class="eyebrow">01　/　音樂的圖層</p><h2>一張圖，怎麼只改天空的顏色？</h2>
+<p>在 Photoshop 裡，圖層合併後，改色會影響整張圖。MIDI 還記得每一個音，但同一軌裡的旋律常混在一起。想換樂器，就得先知道該選哪些音。</p></div>
+<div class="analogy">
+<div class="viewbox"><div class="bar"><b id="artName">合併圖片</b><span>IMAGE</span></div>
+<svg id="land" viewBox="0 0 640 320" role="img" aria-label="天空、遠山與湖面組成的向量風景">
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#4087a6"/><stop offset=".72" stop-color="#bceee0"/></linearGradient><linearGradient id="water" x2="0" y2="1"><stop stop-color="#398a91"/><stop offset="1" stop-color="#14506a"/></linearGradient></defs>
+<g class="sky"><path d="M0 0H640V320H0Z" fill="url(#sky)"/><circle cx="432" cy="116" r="57" fill="#fff0c2"/></g>
+<g class="mountain"><path d="M0 151L99 80 170 132 218 114 343 178 392 155 421 171 550 71 640 146V318H0Z" fill="#377289"/><path d="M0 177L146 140 276 191 337 175 411 213 533 142 640 108V320H0Z" fill="#22516a"/><path d="M0 128L114 178 157 176 379 242 545 169 640 161V320H0Z" fill="#103349"/></g>
+<g><path d="M0 230H640V320H0Z" fill="url(#water)"/><path stroke="#9bcacb" stroke-width="3" opacity=".66" d="M103 248h87m54 6h112m-142 12h80m90-26h114m-90 9h62m-78 11h106m-75 14h36m-102 19h64"/><path d="M0 256L210 320H0ZM640 259L503 320H640Z" fill="#102738"/></g></svg></div>
+<div class="viewbox"><div class="bar"><b id="musicName">混合 MIDI</b><span>MIDI</span></div><div id="miniRoll" class="roll"></div></div>
+</div>
+<div class="actionline"><button id="split" class="primary"><i data-i="layers"></i>拆開圖層</button><button id="tint">替整體換色</button><a href="#challenge" class="text-link">試著自己找旋律 <i data-i="arrow"></i></a></div>
+<p id="layerText" class="status" aria-live="polite">試著換色，然後拆開圖層再試一次。</p>
+</div></section>
+<section id="challenge"><div class="wrap">
+<div class="section-title"><p class="eyebrow">02　/　四小節挑戰</p><h2>你能找出這條旋律嗎？</h2>
+<p>這是公開練習曲，與影片案例不同。你是編曲家，想把一條法國號旋律交給大提琴。先聽目標，再點選下方的音符。再點一次就能取消。</p></div>
+<div class="panel">
+<div class="challenge-top"><button class="primary" id="listenTarget"><i data-i="listen"></i>聽目標旋律</button><button id="listenAll"><i data-i="play"></i>播放原曲</button><button id="listenPick" disabled>聽選取的音</button><button id="stopPick" aria-label="停止挑戰試聽"><i data-i="stop"></i></button>
+<div class="counters"><b id="chosen">0 / 7</b> 音 <span id="moves">0 次操作</span><time id="timer">00:00</time></div></div>
+<div class="roll" id="pickRoll"></div>
+<div class="challenge-bottom"><button id="changeSome" disabled>選取的音換成大提琴</button><button id="changeAll">直接更換整軌樂器</button><button id="hint" class="plain"><i data-i="hint"></i>提示</button><button id="clear" class="plain">清除選取</button><button id="restart" class="plain">重新挑戰</button></div></div>
+<p id="feedback" class="status" role="status">指定旋律是練習曲中 Graph P1 的 7 個音。這是示範分組，並非人工標準答案。</p>
+<div class="actionline"><button id="reveal" class="primary">查看演算法的聲部重建結果 <i data-i="arrow"></i></button><a id="skipGame" href="#compare" class="text-link">跳過挑戰</a></div>
+</div></section>
+<section id="compare"><div class="wrap">
+<div class="section-title"><p class="eyebrow">03　/　分組比較</p><h2>同樣的 39 個音，三種分組</h2>
+<p>切換方法，看看每種顏色串起哪些音。三個版本保留了相同的 39 個音符，改變的是音符的分組方式與後續編輯能力。</p></div>
+<div class="panel"><div class="compare-top"><div class="group" id="methods"><button data-m="Original" aria-pressed="true">Original</button><button data-m="Greedy">Greedy</button><button data-m="Graph">Graph</button></div><span id="counts"></span><span class="ok"><i data-i="check"></i>完整保留 39 / 39 音</span></div>
+<div id="comparisonRoll" class="roll"></div>
+<div class="transport" id="compareBar"></div>
+<div id="compareLegend" class="legends"></div></div>
+<div class="actionline"><p class="muted">練習曲由原演算法預先分組。切換時沿用相同音色與播放位置。</p><a class="text-link" href="#studio">試著改一個聲部 <i data-i="arrow"></i></a></div>
+</div></section>
+<section id="studio"><div class="wrap">
+<div class="studio-title"><div><p class="eyebrow">04　/　編曲工作站</p><h2>這次，只改一條旋律。</h2></div>
+<button class="primary" id="quick"><i data-i="play"></i>只將第一聲部換成大提琴</button></div>
+<div id="console" class="panel">
+<div class="studio-head"><div id="studioBar" class="transport"></div>
+<div class="group" id="ab"><button data-ab="A">A 原始</button><button data-ab="B" aria-pressed="true">B 修改</button></div>
+<button id="resetMix" aria-label="重置所有設定" title="重置所有設定"><i data-i="reset"></i></button>
+<button id="saveMix"><i data-i="save"></i>下載 MIDI</button></div>
+<div id="mixRoll" class="roll"></div><div id="lanes"></div>
+</div>
+<div class="presets"><span>人工配器預設</span><button data-preset="horn">全法國號</button><button data-preset="cello">P1 大提琴</button><button data-preset="flute">高音聲部長笛</button><button data-preset="ensemble">混合管弦樂</button></div>
+<p id="mixHelp" class="status" aria-live="polite">點聲部名稱可高亮音符。Solo 單獨聽，Mute 靜音。A 播放原始法國號，B 保留你的修改。</p>
+</div></section>
+<section id="research"><div class="wrap">
+<div class="section-title"><p class="eyebrow">05　/　研究方法與結果</p><h2>演算法接對了多少音？</h2></div>
+<div class="methods-copy">
+<div><h3>SymphonyGen</h3><p>生成式音樂模型。影片裡的 BoTW 伴奏以鋼琴和聲為條件，生成多軌 MIDI。</p></div>
+<div><h3>Greedy</h3><p>規則式後處理。依序查看每個音，從當下可行的旋律線尾選成本低的接法。</p></div>
+<div><h3>Graph</h3><p>規則式後處理。把整段可行的連接放在一起，用圖匹配找出總成本較低的分組。</p></div></div>
+<div class="results"><div class="study"><h3>案例 C 的八段合併評估</h3>
+<p>互動練習另行編寫，未納入下列評估。以下合計八個片段的判斷，175 個音中有 163 個符合單一標註者的評分條件。</p>
+<div data-moment="counter-rolls" class="stats"><div><b data-count>8</b> 個片段</div><div><b data-count>163</b> 個音納入計分</div></div>
+<p>F1 越接近 1，分組與參考越一致。分數不代表音樂更好聽。新版 BoTW 全曲重建仍待驗證。</p></div>
+<div class="chart" id="metrics"></div></div>
+<details id="counterexample"><summary>反例 B　為什麼 Graph 有時會接錯？</summary><p>把兩條雙簧管軌混合後，再檢查能否找回原來的 40 條相鄰連線。第 13–16 小節中，Graph 跳過中間的音，把同音高的兩個音接回去。總成本雖低，卻拆散了原來的旋律。</p><div id="counterData"></div></details>
+</div></section>
+<section id="about"><div class="wrap">
+<p class="eyebrow">06　/　專案資訊</p>
+<h2>讓 AI 生成的音樂，<br>成為可以繼續創作的素材。</h2>
+<div class="actions"><a class="btn primary" href="https://www.youtube.com/watch?v=Zw6nSqgre-4" target="_blank" rel="noopener noreferrer"><i data-i="video"></i>觀看完整 Demo</a><button id="downloadData"><i data-i="save"></i>下載展示資料</button></div>
+<div class="info">
+<details><summary>下載內容與研究範圍</summary><p>展示資料包含練習曲的 39 個音符、三種分組、八段合併分數及案例 B 的反例摘要。僅提供此示範所需欄位，沒有個別人工標註。工作站則能下載修改後的五軌 MIDI。</p></details>
+<details><summary>技術與音源來源</summary><p>瀏覽器以 Web Audio API 播放 FluidR3 GM 音源，和影片裡的 Logic Pro 音源略有不同。部分示範配器超出真實樂器常用音域。</p>
+<p><a href="https://arxiv.org/abs/2604.25498">SymphonyGen 論文</a> · <a href="https://github.com/gleitz/midi-js-soundfonts">MIDI.js Soundfonts</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · <a href="./licenses.txt">音源授權</a> · <a href="./font-license.txt">字體授權</a></p></details>
+<details><summary>AI 協作揭露</summary><p>SymphonyGen 生成上游音樂。研究以規則式演算法重建聲部，再用人工參考與原始音軌檢查。Codex 依專案需求協助整理證據、撰寫網站與測試程式。網頁切換的是既有結果，音色範例是手動指定的展示配置。</p></details>
+</div>
+<footer><b>蔡禮安　／　國立陽明交通大學</b><span>人工智慧導論期末專案</span><a href="#home">回到頂端 ↑</a></footer>
+</div></section>
+</main><div id="toast" role="status"></div>
+<noscript>請啟用 JavaScript 來操作播放器和分軌工作站。</noscript>
+</body></html>

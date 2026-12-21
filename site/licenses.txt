@@ -1,0 +1,31 @@
+Orchestra Reconstruct / 試聽音源
+
+FluidR3_GM, from MIDI.js Soundfonts by Benjamin Gleitzman and contributors
+https://github.com/gleitz/midi-js-soundfonts/tree/gh-pages/FluidR3_GM
+https://github.com/gleitz/midi-js-soundfonts#soundfont-license
+CC BY 3.0  https://creativecommons.org/licenses/by/3.0/
+The bundled audio consists of 12 MP3 notes from each of french_horn, cello, violin, flute, clarinet, acoustic_grand_piano and orchestral_harp. MP3s were extracted from their JS containers and renamed. No re-encoding. Playback changes gain and duration. No endorsement is implied.
+
+Original Fluid (R3) SoundFont
+Copyright (c) 2000-2002, 2008 Frank Wen
+Acknowledgements include Toby Smithe, Suren M. Seron, Scott Hanan, Steve Aupperle, Chris Gillman, Alex Taubr, Chris Prola, Andrew Klenk, Winfried Hubbe, Dylan, Tim, Gort, Uros Katic and Ethan Winer.
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+Instrument Sans / The Instrument Sans Project Authors. SIL Open Font License 1.1. See font-license.txt.

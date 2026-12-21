@@ -1,0 +1,421 @@
+{
+  "metrics": {
+    "Original": [
+      0.5567,
+      0.6535
+    ],
+    "Greedy": [
+      0.8087,
+      0.6882
+    ],
+    "Graph": [
+      0.853,
+      0.7861
+    ]
+  },
+  "counter": {
+    "greedy": {
+      "hits": 36,
+      "links": 40,
+      "cost": 15.9943
+    },
+    "graph": {
+      "hits": 20,
+      "links": 40,
+      "cost": 14.1193
+    }
+  },
+  "notes": [
+    {
+      "id": 0,
+      "pitch": 67,
+      "start": 0,
+      "end": 480,
+      "velocity": 84,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 1,
+      "pitch": 69,
+      "start": 480,
+      "end": 960,
+      "velocity": 85,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 2,
+      "pitch": 66,
+      "start": 960,
+      "end": 1920,
+      "velocity": 86,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 3,
+      "pitch": 69,
+      "start": 1920,
+      "end": 3360,
+      "velocity": 87,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 4,
+      "pitch": 67,
+      "start": 3360,
+      "end": 3840,
+      "velocity": 88,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 5,
+      "pitch": 69,
+      "start": 3840,
+      "end": 5760,
+      "velocity": 89,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 6,
+      "pitch": 67,
+      "start": 5760,
+      "end": 7680,
+      "velocity": 90,
+      "Original": 1,
+      "Greedy": 5,
+      "Graph": 1
+    },
+    {
+      "id": 7,
+      "pitch": 59,
+      "start": 0,
+      "end": 960,
+      "velocity": 91,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 2
+    },
+    {
+      "id": 8,
+      "pitch": 62,
+      "start": 960,
+      "end": 1920,
+      "velocity": 92,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 2
+    },
+    {
+      "id": 9,
+      "pitch": 60,
+      "start": 1920,
+      "end": 2880,
+      "velocity": 93,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 2
+    },
+    {
+      "id": 10,
+      "pitch": 59,
+      "start": 2880,
+      "end": 3840,
+      "velocity": 94,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 2
+    },
+    {
+      "id": 11,
+      "pitch": 62,
+      "start": 3840,
+      "end": 4800,
+      "velocity": 84,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 2
+    },
+    {
+      "id": 12,
+      "pitch": 60,
+      "start": 4800,
+      "end": 5760,
+      "velocity": 85,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 2
+    },
+    {
+      "id": 13,
+      "pitch": 59,
+      "start": 5760,
+      "end": 6720,
+      "velocity": 86,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 2
+    },
+    {
+      "id": 14,
+      "pitch": 62,
+      "start": 6720,
+      "end": 7680,
+      "velocity": 87,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 2
+    },
+    {
+      "id": 15,
+      "pitch": 55,
+      "start": 0,
+      "end": 480,
+      "velocity": 88,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 16,
+      "pitch": 57,
+      "start": 480,
+      "end": 960,
+      "velocity": 89,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 17,
+      "pitch": 54,
+      "start": 960,
+      "end": 1920,
+      "velocity": 90,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 3
+    },
+    {
+      "id": 18,
+      "pitch": 57,
+      "start": 1920,
+      "end": 3840,
+      "velocity": 91,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 3
+    },
+    {
+      "id": 19,
+      "pitch": 57,
+      "start": 3840,
+      "end": 4800,
+      "velocity": 92,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 20,
+      "pitch": 57,
+      "start": 4800,
+      "end": 5760,
+      "velocity": 93,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 21,
+      "pitch": 55,
+      "start": 5760,
+      "end": 6720,
+      "velocity": 94,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 22,
+      "pitch": 59,
+      "start": 6720,
+      "end": 7680,
+      "velocity": 84,
+      "Original": 1,
+      "Greedy": 4,
+      "Graph": 4
+    },
+    {
+      "id": 23,
+      "pitch": 52,
+      "start": 0,
+      "end": 960,
+      "velocity": 85,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 24,
+      "pitch": 52,
+      "start": 960,
+      "end": 1920,
+      "velocity": 86,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 25,
+      "pitch": 52,
+      "start": 1920,
+      "end": 3360,
+      "velocity": 87,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 26,
+      "pitch": 54,
+      "start": 3360,
+      "end": 3840,
+      "velocity": 88,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 27,
+      "pitch": 55,
+      "start": 3840,
+      "end": 4800,
+      "velocity": 89,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 28,
+      "pitch": 54,
+      "start": 4800,
+      "end": 5760,
+      "velocity": 90,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 29,
+      "pitch": 52,
+      "start": 5760,
+      "end": 6720,
+      "velocity": 91,
+      "Original": 1,
+      "Greedy": 2,
+      "Graph": 4
+    },
+    {
+      "id": 30,
+      "pitch": 55,
+      "start": 6720,
+      "end": 7680,
+      "velocity": 92,
+      "Original": 1,
+      "Greedy": 3,
+      "Graph": 3
+    },
+    {
+      "id": 31,
+      "pitch": 48,
+      "start": 0,
+      "end": 960,
+      "velocity": 93,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 32,
+      "pitch": 50,
+      "start": 960,
+      "end": 1920,
+      "velocity": 94,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 33,
+      "pitch": 48,
+      "start": 1920,
+      "end": 2880,
+      "velocity": 84,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 34,
+      "pitch": 50,
+      "start": 2880,
+      "end": 3840,
+      "velocity": 85,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 35,
+      "pitch": 52,
+      "start": 3840,
+      "end": 4800,
+      "velocity": 86,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 36,
+      "pitch": 50,
+      "start": 4800,
+      "end": 5760,
+      "velocity": 87,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 37,
+      "pitch": 48,
+      "start": 5760,
+      "end": 6720,
+      "velocity": 88,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    },
+    {
+      "id": 38,
+      "pitch": 50,
+      "start": 6720,
+      "end": 7680,
+      "velocity": 89,
+      "Original": 1,
+      "Greedy": 1,
+      "Graph": 5
+    }
+  ],
+  "source": "Original teaching exercise, independent of datasets B and C"
+}
